@@ -26,10 +26,28 @@ waitForPort = 5000
 [workflows.workflow.metadata]
 outputType = "webview"
 
+[[workflows.workflow]]
+name = "Git push"
+mode = "sequential"
+author = 49038885
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "git push $GIT_URL"
+
+[[workflows.workflow]]
+name = "Git status"
+mode = "sequential"
+author = 49038885
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "git status"
+
 [[ports]]
 localPort = 5000
 externalPort = 80
 
 [[ports]]
-localPort = 33985
+localPort = 40597
 externalPort = 3000
