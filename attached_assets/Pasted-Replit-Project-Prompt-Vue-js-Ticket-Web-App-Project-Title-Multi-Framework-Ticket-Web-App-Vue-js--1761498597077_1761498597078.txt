@@ -1,0 +1,109 @@
+Replit Project Prompt: Vue.js Ticket Web App
+Project Title: Multi-Framework Ticket Web App - Vue.js Implementation
+
+Goal: Build a robust, single-page Ticket Management Web Application using Vue.js (including Vue Router and Pinia/Vuex for state management) that adheres to a strict set of design and feature requirements.
+
+Framework: Vue.js (latest stable version)
+
+🎯 Core Features & Requirements
+1. Landing Page
+Design: Display the app name, description, and "Login" / "Get Started" Call-to-Action buttons.
+
+Hero Section: Must feature a wavy background (SVG or CSS clip-path) and include at least one decorative circle (CSS or SVG) overlapping the section.
+
+Structure: Include box-shaped sections (for features) with shadows and rounded corners.
+
+Layout: Content must be centered with a max-width of 1440px on large screens.
+
+Responsiveness: Fully responsive layout with mobile (stacked, collapsible nav) and tablet/desktop adaptations (multi-column grid).
+
+Footer: Consistent footer across all pages.
+
+2. Authentication Screen (/auth/login, /auth/signup)
+Build Login and Signup pages with real-time form validation.
+
+Feedback: Provide inline error messages and use toast/snackbar notifications for failed logins or invalid credentials.
+
+Redirection: Redirect to the /dashboard on successful authentication.
+
+Simulation: Use localStorage or a mock token system for authentication simulation.
+
+3. Dashboard (/dashboard)
+Access Control: Must be a protected route, accessible only with a valid session token.
+
+Content: Display summary statistics (e.g., Total, Open, Resolved tickets).
+
+Navigation: Include a link to the Ticket Management screen.
+
+Logout: Visible Logout button that clears the session and redirects to /auth/login.
+
+Layout: Must follow the max-width: 1440px, centered rule.
+
+4. Ticket Management Screen (CRUD) (/tickets)
+Access Control: Must be a protected route.
+
+Create: Form to create new tickets with real-time validation.
+
+Read: Display existing tickets as a list of card-style boxes with status tags.
+
+Update: Form to edit existing ticket details with real-time validation.
+
+Delete: Allow ticket removal with a confirmation step.
+
+Feedback: All actions must display clear success/error feedback via inline messages or toast notifications.
+
+⚙️ Mandates and Constraints
+Data Validation
+Mandatory Fields: title and status are required.
+
+Status Values: status must strictly accept only: "open", "in_progress", "closed".
+
+Feedback: Validation errors must be displayed in a user-friendly manner (inline/toasts).
+
+Session and Security
+Protected Routes: /dashboard and /tickets must be guarded.
+
+Session Storage Key: Authentication simulation must use localStorage with the key name: ticketapp_session.
+
+Unauthorized Access: Unauthorized users attempting to access restricted routes must be redirected to /auth/login.
+
+Logout: Must clear the session (remove ticketapp_session from localStorage) and redirect to the Landing Page (/).
+
+Design Consistency
+Max Width: Centered content with a max-width: 1440px.
+
+Decorative Elements: Include a wavy SVG hero background and at least two circular decorative elements across the site.
+
+Containers: Use card-like boxes with shadows/rounded corners for stats, tickets, and features.
+
+Status Colors:
+
+open → Green tone
+
+in_progress → Amber tone
+
+closed → Gray tone
+
+Error Handling
+Implement a consistent error-handling system for:
+
+Invalid form inputs (e.g., empty fields).
+
+Unauthorized access (redirect to Login).
+
+Failed mock API/network calls (show toast/inline message).
+
+Use clear, descriptive error messages (e.g., "Session expired," "Failed to load tickets").
+
+✅ Acceptance Criteria (Vue.js)
+Layout: Uses the exact required layout (wave hero, circles, boxes, max-width 1440px).
+
+Security: Enforces authentication and protected routes using the ticketapp_session key.
+
+CRUD: Implements complete ticket CRUD with validation and clear feedback.
+
+Error Handling: Implements consistent and clear error handling for inputs, network, and authorization.
+
+Responsiveness: Provides responsive design and accessibility compliance (semantic HTML, focus states).
+
+Documentation: Includes a complete README.md file (frameworks used, setup steps, state structure, test credentials).
